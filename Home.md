@@ -1,1 +1,1 @@
-Welcome to the Morque wiki!
+Welcome to the Orque wiki!
